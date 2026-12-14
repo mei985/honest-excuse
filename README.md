@@ -4,18 +4,9 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/mei985/honest-excuse/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme)
 [![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/mei985/honest-excuse/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme)
 
-A tiny Python program that writes one line: the excuse you give your
-boss for missing a deadline, honest enough that it might actually
-work, to `entry.txt`.
-
+Two days of "thinking", one day of quiet panic, then the real start.
+This program prints that confession as a single line for the boss.
+Honesty first: no invented server outage, no mystery illness.
+Run `python3 main.py /output` and read `/output/entry.txt`.
+`OUTPUT_DIR` can point elsewhere; `/output` is the default.
 Bounty: https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268
-
-## Run
-
-```bash
-python3 main.py /output
-cat /output/entry.txt
-```
-
-The output directory may also be set with the `OUTPUT_DIR`
-environment variable; it defaults to `/output`.
